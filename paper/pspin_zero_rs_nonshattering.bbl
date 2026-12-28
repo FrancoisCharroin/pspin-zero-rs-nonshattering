@@ -1,0 +1,145 @@
+\providecommand{\bysame}{\leavevmode\hbox to3em{\hrulefill}\thinspace}
+\providecommand{\MR}{\relax\ifhmode\unskip\space\fi MR }
+% \MRhref is called by the amsart/book/proc definition of \MR.
+\providecommand{\MRhref}[2]{%
+  \href{http://www.ams.org/mathscinet-getitem?mr=#1}{#2}
+}
+\providecommand{\href}[2]{#2}
+\begin{thebibliography}{HMRW24}
+
+\bibitem[AA{\v{C}}13]{AuffingerBenArousCerny2013}
+Antonio Auffinger, G{\'e}rard~Ben Arous, and Ji{\v{r}}{\'i} {\v{C}}ern{\'y}, \emph{Random matrices and complexity of spin glasses}, Communications on Pure and Applied Mathematics \textbf{66} (2013), no.~2, 165--201.
+
+\bibitem[AAS25]{AuffingerElAlaouiSellke2025}
+Antonio Auffinger, Ahmed~El Alaoui, and Mark Sellke, \emph{On the discontinuous breaking of replica symmetry and shattering in mean-field spin glasses}, 2025, arXiv:2506.02238 (June 2, 2025).
+
+\bibitem[ABM22]{BenArousBourgadeMcKenna2022}
+G{\'e}rard~Ben Arous, Paul Bourgade, and Benjamin McKenna, \emph{Exponential growth of random determinants beyond invariance}, Probability and Mathematical Physics \textbf{3} (2022), no.~4, 731--789.
+
+\bibitem[ADG01]{BenArousDemboGuionnet2001}
+G{\'e}rard~Ben Arous, Amir Dembo, and Alice Guionnet, \emph{Aging of spherical spin glasses}, Probability Theory and Related Fields \textbf{120} (2001), no.~1, 1--67.
+
+\bibitem[AG97]{BenArousGuionnet1997}
+G{\'e}rard~Ben Arous and Alice Guionnet, \emph{Large deviations for {Wigner's} law and {Voiculescu's} non-commutative entropy}, Probability Theory and Related Fields \textbf{108} (1997), no.~4, 517--542.
+
+\bibitem[AGZ10]{AndersonGuionnetZeitouni2010}
+Greg~W. Anderson, Alice Guionnet, and Ofer Zeitouni, \emph{An introduction to random matrices}, Cambridge Studies in Advanced Mathematics, vol. 118, Cambridge University Press, Cambridge, 2010.
+
+\bibitem[AJ18]{BenArousJagannath2018}
+G{\'e}rard~Ben Arous and Aukosh Jagannath, \emph{Spectral gap estimates in mean field spin glasses}, Communications in Mathematical Physics \textbf{361} (2018), no.~1, 1--52.
+
+\bibitem[AJ24]{BenArousJagannath2024}
+\bysame, \emph{Shattering versus metastability in spin glasses}, Communications on Pure and Applied Mathematics \textbf{77} (2024), no.~1, 139--176.
+
+\bibitem[AMS25]{ElAlaouiMontanariSellke2025}
+Ahmed~El Alaoui, Andrea Montanari, and Mark Sellke, \emph{Shattering in pure spherical spin glasses}, Communications in Mathematical Physics \textbf{406} (2025), no.~5, Paper no. 111.
+
+\bibitem[AT07]{AdlerTaylor2007}
+Robert~J. Adler and Jonathan~E. Taylor, \emph{Random fields and geometry}, Springer Monographs in Mathematics, Springer, New York, 2007.
+
+\bibitem[AW09]{AzaisWschebor2009}
+Jean-Marc Aza{\"i}s and Mario Wschebor, \emph{Level sets and extrema of random processes and fields}, John Wiley \& Sons, Hoboken, NJ, 2009.
+
+\bibitem[BLM13]{BoucheronLugosiMassart2013}
+St{\'e}phane Boucheron, G{\'a}bor Lugosi, and Pascal Massart, \emph{Concentration inequalities: A nonasymptotic theory of independence}, Oxford University Press, Oxford, 2013.
+
+\bibitem[Bor75]{Borell1975}
+Christer Borell, \emph{The {Brunn--Minkowski} inequality in {Gauss} space}, Inventiones Mathematicae \textbf{30} (1975), no.~2, 207--216.
+
+\bibitem[CC05]{CastellaniCavagna2005}
+Tommaso Castellani and Andrea Cavagna, \emph{Spin-glass theory for pedestrians}, Journal of Statistical Mechanics: Theory and Experiment \textbf{2005} (2005), no.~05, P05012.
+
+\bibitem[Cha53]{Chabauty1953}
+Claude Chabauty, \emph{R{\'e}sultats sur l'empilement de calottes {\'e}gales sur une p{\'e}risph{\`e}re de {$R^n$} et correction {\`a} un travail ant{\'e}rieur}, Comptes Rendus Hebdomadaires des S{\'e}ances de l'Acad{\'e}mie des Sciences \textbf{236} (1953), 1462--1464.
+
+\bibitem[Che13]{Chen2013}
+Wei-Kuo Chen, \emph{The {Aizenman--Sims--Starr} scheme and {Parisi} formula for mixed {$p$}-spin spherical models}, Electronic Journal of Probability \textbf{18} (2013), Paper no. 94, 1--14.
+
+\bibitem[CS92]{CrisantiSommers1992}
+Andrea Crisanti and Hans-J{\"u}rgen Sommers, \emph{The spherical {$p$}-spin interaction spin glass model: the statics}, Zeitschrift f{\"u}r Physik B Condensed Matter \textbf{87} (1992), no.~3, 341--354.
+
+\bibitem[CZ14]{CohnZhao2014}
+Henry Cohn and Yufei Zhao, \emph{Sphere packing bounds via spherical codes}, Duke Mathematical Journal \textbf{163} (2014), no.~10, 1965--2002.
+
+\bibitem[Fyo04]{Fyodorov2004}
+Yan~V. Fyodorov, \emph{Complexity of random energy landscapes, glass transition, and absolute value of the spectral determinant of random matrices}, Physical Review Letters \textbf{92} (2004), no.~24, 240601.
+
+\bibitem[GJ21]{GamarnikJagannath2021}
+David Gamarnik and Aukosh Jagannath, \emph{The overlap gap property and approximate message passing algorithms for {$p$}-spin models}, The Annals of Probability \textbf{49} (2021), no.~1, 180--205.
+
+\bibitem[GJK25]{GamarnikJagannathKizildag2025}
+David Gamarnik, Aukosh Jagannath, and Eren~C. K{\i}z{\i}lda{\u{g}}, \emph{Shattering in the {Ising} {$p$}-spin glass model}, Probability Theory and Related Fields \textbf{193} (2025), no.~1--2, 89--141.
+
+\bibitem[HMP24]{HuangMontanariPham2024}
+Brice Huang, Andrea Montanari, and Huy~Tuan Pham, \emph{Sampling from spherical spin glasses in total variation via algorithmic stochastic localization}, 2024, arXiv:2404.15651v2 (v1 Apr. 2024; v2 Oct. 2026).
+
+\bibitem[HMP26]{HuangMontanariPham2026}
+\bysame, \emph{Approximating the {Gibbs} measure of spherical spin glasses to within {$o(N^{-1/2})$} in the replica symmetric phase}, 2026, arXiv:2610.32649 (Oct. 2026).
+
+\bibitem[HMRW24]{HuangMohantyRajaramanWu2024}
+Brice Huang, Sidhanth Mohanty, Amit Rajaraman, and David~X. Wu, \emph{Weak {Poincar{\'e}} inequalities, simulated annealing, and sampling from spherical spin glasses}, 2024, Full version: arXiv:2411.09075v2 (Nov. 22, 2024); extended abstract in Proc. 57th Annual ACM Symposium on Theory of Computing (STOC 2025), pp. 915--923.
+
+\bibitem[HS23]{HuangSellke2023}
+Brice Huang and Mark Sellke, \emph{A constructive proof of the spherical {Parisi} formula}, 2023, arXiv:2311.15495.
+
+\bibitem[JLM20]{JagannathLopattoMiolane2020}
+Aukosh Jagannath, Patrick Lopatto, and L{\'e}o Miolane, \emph{Statistical thresholds for tensor {PCA}}, The Annals of Applied Probability \textbf{30} (2020), no.~4, 1910--1933.
+
+\bibitem[Kim26]{Kim2026}
+Taegyun Kim, \emph{Non-shattering at and above the dynamical temperature in the spherical pure {$p$}-spin model}, 2026, arXiv:2608.14369v2 (v1 Aug. 14, 2026; v2 Aug. 21, 2026).
+
+\bibitem[KL78]{KabatianskyLevenshtein1978}
+Grigory~A. Kabatiansky and Vladimir~I. Levenshtein, \emph{On bounds for packings on a sphere and in space}, Problems of Information Transmission \textbf{14} (1978), no.~1, 1--17, Russian original in Problemy Peredachi Informatsii 14(1):3--25, 1978.
+
+\bibitem[Led01]{Ledoux2001}
+Michel Ledoux, \emph{The concentration of measure phenomenon}, Mathematical Surveys and Monographs, vol.~89, American Mathematical Society, Providence, RI, 2001.
+
+\bibitem[Lev79]{Levenshtein1979}
+Vladimir~I. Levenshtein, \emph{On bounds for packings in {$n$}-dimensional {Euclidean} space}, Soviet Mathematics Doklady \textbf{20} (1979), no.~2, 417--421, Russian original in Doklady Akademii Nauk SSSR 245(6):1299--1303, 1979.
+
+\bibitem[Meh04]{Mehta2004}
+Madan~Lal Mehta, \emph{Random matrices}, 3rd ed., Pure and Applied Mathematics, vol. 142, Elsevier / Academic Press, Amsterdam, 2004.
+
+\bibitem[Pan13]{Panchenko2013}
+Dmitry Panchenko, \emph{The {Sherrington--Kirkpatrick} model}, Springer Monographs in Mathematics, Springer, New York, 2013.
+
+\bibitem[PV18]{PaourisValettas2018}
+Grigoris Paouris and Petros Valettas, \emph{A {Gaussian} small deviation inequality for convex functions}, The Annals of Probability \textbf{46} (2018), no.~3, 1441--1454.
+
+\bibitem[Ran55]{Rankin1955}
+Robert~A. Rankin, \emph{The closest packing of spherical caps in {$n$} dimensions}, Proceedings of the Glasgow Mathematical Association \textbf{2} (1955), no.~3, 139--144.
+
+\bibitem[RV13]{RudelsonVershynin2013}
+Mark Rudelson and Roman Vershynin, \emph{{Hanson--Wright} inequality and sub-gaussian concentration}, Electronic Communications in Probability \textbf{18} (2013), Paper no. 82, 1--9.
+
+\bibitem[Sha59]{Shannon1959}
+Claude~E. Shannon, \emph{Probability of error for optimal codes in a {Gaussian} channel}, The Bell System Technical Journal \textbf{38} (1959), no.~3, 611--656.
+
+\bibitem[Sub17a]{Subag2017Complexity}
+Eliran Subag, \emph{The complexity of spherical {$p$}-spin models---a second moment approach}, The Annals of Probability \textbf{45} (2017), no.~5, 3385--3450.
+
+\bibitem[Sub17b]{Subag2017Geometry}
+\bysame, \emph{The geometry of the {Gibbs} measure of pure spherical spin glasses}, Inventiones Mathematicae \textbf{210} (2017), no.~1, 135--209.
+
+\bibitem[Sub24]{Subag2024FreeEnergy}
+\bysame, \emph{Free energy landscapes in spherical spin glasses}, Duke Mathematical Journal \textbf{173} (2024), no.~7, 1291--1357.
+
+\bibitem[Sub26]{Subag2026}
+\bysame, \emph{Geometry of spherical spin glasses}, 2026, arXiv:2601.15966 (Jan. 22, 2026; ICM 2026 invited lecture survey).
+
+\bibitem[SZ17]{SubagZeitouni2017}
+Eliran Subag and Ofer Zeitouni, \emph{The extremal process of critical points of the pure {$p$}-spin spherical spin glass model}, Probability Theory and Related Fields \textbf{168} (2017), no.~3--4, 773--820.
+
+\bibitem[Tal06]{Talagrand2006}
+Michel Talagrand, \emph{Free energy of the spherical mean field model}, Probability Theory and Related Fields \textbf{134} (2006), no.~3, 339--382.
+
+\bibitem[Tal11a]{Talagrand2011Vol1}
+\bysame, \emph{Mean field models for spin glasses. volume {I}: Basic examples}, Ergebnisse der Mathematik und ihrer Grenzgebiete. 3. Folge, vol.~54, Springer, Berlin, 2011.
+
+\bibitem[Tal11b]{Talagrand2011Vol2}
+\bysame, \emph{Mean field models for spin glasses. volume {II}: Advanced replica-symmetry and low temperature}, Ergebnisse der Mathematik und ihrer Grenzgebiete. 3. Folge, vol.~55, Springer, Berlin, 2011.
+
+\bibitem[Wyn65]{Wyner1965}
+Aaron~D. Wyner, \emph{Capabilities of bounded discrepancy decoding}, The Bell System Technical Journal \textbf{44} (1965), no.~6, 1061--1122.
+
+\end{thebibliography}
